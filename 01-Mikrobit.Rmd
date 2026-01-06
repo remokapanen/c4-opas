@@ -1,0 +1,25 @@
+# Mikrobiologia ja immunologia
+
+Kurssi koostuu kahdesta isommasta kokonaisuudesta: ensiksi kannattaa opiskella immunologia ja sen jälkeen hypätä nopeasti mikrobeihin. 
+
+## Immunologia 
+
+Sketchyllä on nykyään joitakin immunologiavideoita, mutta en ole niitä itse katsonut. Itse opiskelin immunologian kirjasta nimeltä How the immune system works (Lauren Sompayrac), koska diapaketit olivat mielestäni todella huonoja ja epäselviä. Kirja on todella helppo- ja nopealukuinen; sen voi lukea kokonaan parissa päivässä. 
+
+-	How the immune system works-kirja löytyy USBilta, mutta myös helposti netistä libgenistä
+  - Suosittelen kirjan lukemisen yhteydessä kertaamaan sille valmiiksi tehtyjä anki-kortteja; itse käytin [tätä pakkaa](https://mega.nz/file/Lr5l2bTL#ALKk6GnQVLjNjjnLBBofac8FtCtx0IJuwP-1xSImgjQ). AnKingissakin on joitain kortteja valmiina immunologiasta, samoin kuten Rankissa tägeissä Patologian perusteet 2.1 ja 2.2 (näistä myös vanhat huonohkot opetusvideoni youtubessa: [Akuutti inflammaatio](https://youtu.be/2_Lk1xWy4Os?si=WPqxg9KQkkXrkCDl) ja [Krooninen inflammaatio](https://youtu.be/5u6prT18E5I?si=FVrg-xrr2LB-LqVQ))
+
+
+## Mikrobit 
+
+Katso **Sketchyn mikrobivideoita alkaen bakteereista** ja opiskellen ne niiden numerojärjestyksessä; virukset seuraavaksi, sitten sienet ja vielä loiset 
+
+- Monia videoita ei tarvitse katsoa, sillä ne eivät kuulu kurssialueeseen; tietysti kannattaa katsoa jos jaksaa, mutta järkeä kannattaa käyttää. Kaikki kurssilla mainitut mikrobit kuitenkin kannattaa opiskella Sketchystä. 
+
+Käy läpi videoihin liittyvät kortit; unsuspendaa videon kortit etsimällä videon nimi BetterSearch-add-onilla. Joitain löytyy jo Rankista, kannattaa aina tällaisten videoiden yhteydessä tehdä kortit mieluummin Rankista, koska ne ovat suomeksi ja myös välillä käyvät asioita hieman enemmän läpi. 
+
+- Ei tarvitse ainakaan tässä vaiheessa opintoja (tai käytännössä koskaan) muistaa mm. bakteerien kasvualustoja, joten ne kortit voi suspendaa takaisin jos haluaa. 
+
+Kurssilla myös opetetaan antibiooteista, joten suosittelen jo tässä vaiheessa katsomaan Sketchyn farmisvideoista antibioottiosuuden. 
+
+- Kannattaa vähintään katsoa jotain antibioottien perusteiden videoita youtubesta ja mahdollisesti täydentää osaamista luentodioilla, ellei ehdi katsomaan Sketchyn videoita. 

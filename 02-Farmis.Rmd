@@ -1,0 +1,12 @@
+# Farmakologia
+
+Kurssi alkaa farmakologian perusteilla – kannattaa katsoa Kaplanin farmakologian perusteet/Bootcampin farmakologian perusteet. En muista onko näitä USB-tikulla, mutta löytää ainakin Medical Study Zonesta. 
+
+- Sketchylläkin on nykyään farmiksen perusteita, löytyy USB-tikulta. En itse Sketchyn Pharmacology Foundations -videoita katsonut (ei ollut 2017 SketchyPharmissa, jota itse seurasin), mutta nopeasti vilkaistuna ne vaikuttavat ihan hyviltä. 
+- Tee [lightyearin farmakologian perusteet -kortit](https://ankiweb.net/shared/info/883427591) ja mahdolliset AnKingissa olevat aiheeseen liittyvät kortit 
+
+Itse lääkkeet kannattaa todellakin opiskella Sketchystä. Katso Sketchyn farmisvideoita alkaen autonomisista lääkkeistä (kannattaa katsoa ensimmäisinä) ja liikkuen oman kiinnostuksen/kurssin harjoitustöiden mukaan. 
+
+- Joskus lääkkeiden luokittelutapa tai muutamat käytetyt lääkkeet eroavat Suomen skenestä, joten kannattaa nopeasti vilkaista asiat myös oppikirjoista/dioista harkkoihin valmistautuessa. 
+
+- Kurssilla käsitellään myös muutamia lääkkeitä, joita ei käsitellä Sketchyssä (tai ainakaan 2017-versiossa; en ole liikaa perehtynyt uusiin videoihin). Näiden opiskeluun suosittelen Pixorizea (videot tikulla), joka on samanlainen kuviin perustuva opetusmateriaali kuin Sketchy. Tähänkin on joku ystävällisesti tehnyt valmiiksi [Anki-kortit videoittain](https://drive.google.com/file/d/1xEfEVSnozm17ebL0zJuSEPQmgapFgUR6/view) (tarkemmin koko Pixorize-pakasta [Reddit-julkaisu](https://www.reddit.com/r/medicalschoolanki/comments/1cfahmb/verifiedsmoothbrain_complete_pixorize_deck_april/))

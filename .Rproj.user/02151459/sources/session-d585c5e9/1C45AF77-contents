@@ -1,0 +1,33 @@
+--- 
+title: "C4-opas"
+author: "Remo Kapanen"
+date: "`r Sys.Date()`"
+site: bookdown::bookdown_site
+documentclass: book
+bibliography: [book.bib, packages.bib]
+# url: your book url like https://bookdown.org/yihui/bookdown
+# cover-image: path to the social sharing image like images/cover.jpg
+description:
+link-citations: yes
+github-repo: rstudio/bookdown-demo
+---
+
+# C4
+
+En vielä ole ehtinyt tekemään kaikkia lukuvuoden kortteja valmiiksi enkä järjestelemään valmiita kortteja luennoittain. Tästä johtuen tämä opas on seuraavien lukukausien oppaisiin verrattuna paljon suppeampi tällä hetkellä.
+
+- Opiskelu C4:lla onnistuu todella hyvin jenkkien kolmannen osapuolen USMLE-materiaaleista - pääasiassa siis **Sketchystä** - Sketchyt voi hommaa itse _laillisesti_ [Sketchyn sivuilta](https://www.sketchy.com/explore/medical) joko ostamalla suoraan (taitaa olla joku 400ish dollaria vuodelta) tai pyörittämällä free trialeita tarpeeksi pitkään. 
+  - Sketchyt myös löytyvät USB-tikuista, jotka taitaa tällä hetkellä olla Remediumin hallussa; kannattaa kysellä isännältä yms. kenellä tikut voisivat olla. 
+  - **Mielestäni Sketchyt ovat mikrobien ja farmiksen opiskeluun ns. kultainen standardi ja mitään tehokkaampaa tapaa ei ole muistaa kyseisten oppiaineiden materiaaleja.** Vielä nykyäänkin aina kun on tarve muistaa jonkin lääkkeen haittavaikutukset/vaikutusmekanismi yms tai jonkin mikrobin piirteet tai taudinkuva, niin ensimmäisenä lähden selaamaan Sketchyjä läpi päässäni. En muistaisi varmasti puoliakaan asioista ilman Sketchyä ja paras puoli Sketchystä on se varmuus, jonka se tuo asioihin - jos muistat jonkin kuvan, niin voit olla varma siitä, että muistat asian oikein etkä sekoita sitä johonkin muuhun. 
+  - Farmiksen ja mikrobien opiskeluun kannattaa panostaa, sillä näiden kahden oppimäärän osaamisella pärjää hyvin pitkälle ja ne tekevät loppuopinnoista paljon helpommat. Pelkästään patologian, farmiksen ja mikrobien osaamisella pääsee mielestäni sisätaudeista läpi melkein lukematta itse kyseisellä kurssilla ollenkaan lisää. 
+  
+Ne kortit, joita en ole vielä saanut valmiiksi Rankiin, löytyvät hyvissä määrin AnKingista. AnKing v12 löytyy myös ym. USB-tikulta tai sen voi ladata [AnkiHubin](https://www.ankihub.net/) tilaajana (maksaa 6 dollaria). AnkiHubin tilausta ei tarvitse jatkaa ensimmäisen kuukauden jälkeen, vaan tilauksen voi lopettaa, jos ei tarvitse jatkuvia päivityksiä. 
+
+- Sama käyttöperiaate kuin Rankissa: **suspendaa kaikki kortit alkuun ja unsuspendaa katsomasi videon kortit aina yksi kerrallaan, silloin kun haluat opiskella kyseiset kortit.** 
+  - Tägien etsimisessä auttaa BetterSearch add-on. [Nopea esimerkki add-onista Anki-oppaassa kohdassa 4.5.1 Tagien etsiminen](https://ankin-perusteet.netlify.app/korttien-luominen-ja-organisointi#tagit). 
+  
+Niistä asioista, joista ei ole valmiiksi tehtyjä kortteja, ja jotka vaikuttavat tärkeiltä, kannattaa ihmeessä tehdä myös omia kortteja. 
+
+## Ranki
+
+Rankin käyttöönoton ja käytön ohjeet löytyy nettisivujeni [Ranki-alasivulta](https://remokapanen.com/ranki/). Ankista perusohjeet [Anki-alasivulla](https://remokapanen.com/anki/). 
